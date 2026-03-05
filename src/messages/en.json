@@ -1,1 +1,105 @@
-{}
+{
+  "Common": {
+    "title": "AlphaVerse",
+    "nav": {
+      "whatWeDo": "What We Do",
+      "results": "Results",
+      "partners": "Partners",
+      "contact": "Contact"
+    }
+  },
+  "Hero": {
+    "badge": "Next Gen Software Development Agency",
+    "title": "Leading the Next Generation of",
+    "titleAccent": "Software Innovation",
+    "description": "AlphaVerse scales startups and businesses into the future through high-end engineering, stunning UI/UX, and smart innovation.",
+    "cta": "Explore Our Vision",
+    "stats": [
+      { "value": "99%", "label": "Success Rate" },
+      { "value": "5x", "label": "Faster Scaling" },
+      { "value": "20+", "label": "Enterprise Partners" },
+      { "value": "$100M+", "label": "Client Value" }
+    ],
+    "trustedGlobally": "Trusted Globally"
+  },
+  "WhatWeDo": {
+    "title": "What We Do",
+    "subtitle": "Future-Proof Solutions",
+    "description": "We don't just build apps; we architect ecosystems that define the next generation of business.",
+    "services": [
+      {
+        "title": "Product Engineering",
+        "description": "Crafting resilient, high-performance software systems that scale with your ambitions."
+      },
+      {
+        "title": "Immersive UI/UX",
+        "description": "Designing stunning, intuitive interfaces that deliver premium user experiences."
+      },
+      {
+        "title": "AI & Automation",
+        "description": "Integrating cutting-edge intelligence to streamline operations and drive innovation."
+      }
+    ]
+  },
+  "Results": {
+    "title": "Results We Deliver",
+    "subtitle": "Our Promise",
+    "items": [
+      { "title": "Market Dominance", "description": "We equip you with the tools to lead your industry, not just follow." },
+      { "title": "Operational Excellence", "description": "Streamlined workflows and automated systems that boost efficiency by 300%." },
+      { "title": "Stunning Brand Identity", "description": "Digital products that evoke trust and position you as a market leader." }
+    ],
+    "growthOptimized": "Growth Optimized"
+  },
+  "Partners": {
+    "title": "Global Partners & Collaborators"
+  },
+  "Footer": {
+    "tagline": "The Future is Built Here.",
+    "contact": "Contact Us",
+    "linkedin": "LinkedIn",
+    "phone": "Phone",
+    "email": "Email",
+    "rights": "© 2026 AlphaVerse. Leading the Next Generation.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "Privacy": {
+    "title": "Privacy Policy",
+    "intro": {
+      "title": "Introduction",
+      "text": "At AlphaVerse, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website."
+    },
+    "collect": {
+      "title": "Information We Collect",
+      "text": "We may collect personal information such as your name, email address, and phone number when you contact us directly. We also collect usage data through cookies to improve our services."
+    },
+    "usage": {
+      "title": "How We Use Your Information",
+      "text": "Your information is used to communicate with you, provide our services, and analyze website performance to ensure a premium user experience."
+    },
+    "security": {
+      "title": "Data Security",
+      "text": "We implement high-end security measures to protect your personal data from unauthorized access or disclosure."
+    }
+  },
+  "Terms": {
+    "title": "Terms of Service",
+    "acceptance": {
+      "title": "Acceptance of Terms",
+      "text": "By accessing AlphaVerse, you agree to be bound by these Terms of Service and all applicable laws and regulations."
+    },
+    "ip": {
+      "title": "Intellectual Property",
+      "text": "All content, logos, and software engineering patterns on this site are the exclusive property of AlphaVerse and are protected by international copyright laws."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "text": "The materials on AlphaVerse's website are provided on an 'as is' basis. AlphaVerse makes no warranties, expressed or implied, regarding accuracy or reliability."
+    },
+    "liability": {
+      "title": "Limitation of Liability",
+      "text": "In no event shall AlphaVerse or its partners be liable for any damages arising out of the use or inability to use the materials on our website."
+    }
+  }
+}

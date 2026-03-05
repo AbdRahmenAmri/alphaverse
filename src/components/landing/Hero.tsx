@@ -1,199 +1,144 @@
 'use client'
 
 import { motion } from 'motion/react'
-import { ArrowRight, Sparkles, Code2, Zap } from 'lucide-react'
+import { ArrowRight, Sparkles, Globe } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { useTranslations } from 'next-intl'
+import { ThreeScene } from './ThreeScene'
 
 export function Hero() {
-  const scrollToContact = () => {
-    const element = document.querySelector('#contact')
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
-    }
-  }
+  const t = useTranslations('Hero')
 
-  const scrollToPortfolio = () => {
-    const element = document.querySelector('#portfolio')
+  const scrollToSection = (id: string) => {
+    const element = document.querySelector(id)
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' })
     }
   }
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-slate-50 via-white to-blue-50/100">
-      {/* Background Elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        {/* Gradient Orbs */}
-        <div className="absolute top-1/4 -left-32 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl" />
-        <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-indigo-400/20 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-r from-blue-100/40 to-indigo-100/40 rounded-full blur-3xl" />
-
-        {/* Grid Pattern */}
-        <div
-          className="absolute inset-0 opacity-[0.015]"
-          style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23000000' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+    <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden bg-[#020617] text-white">
+      {/* Dynamic Background */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        {/* Animated Orbs - Simplified for mobile */}
+        <motion.div
+          animate={{
+            scale: [1, 1.1, 1],
+            opacity: [0.2, 0.3, 0.2],
           }}
+          transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+          className="absolute -top-20 -left-20 w-[300px] md:w-[600px] h-[300px] md:h-[600px] bg-purple-600/20 rounded-full blur-[80px] md:blur-[120px]"
+        />
+        <motion.div
+          animate={{
+            scale: [1.1, 1, 1.1],
+            opacity: [0.1, 0.2, 0.1],
+          }}
+          transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+          className="absolute -bottom-40 -right-20 w-[400px] md:w-[800px] h-[400px] md:h-[800px] bg-blue-600/10 rounded-full blur-[100px] md:blur-[140px]"
+        />
+
+        {/* Grid Overlay */}
+        <div
+          className="absolute inset-0 opacity-[0.03] md:opacity-[0.05] bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px]"
         />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-32 pb-20">
-        <div className="text-center max-w-4xl mx-auto">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-28 pb-4 w-full grid lg:grid-cols-2 gap-12 items-center text-center lg:text-start">
+        <div className="flex flex-col items-center lg:items-start">
           {/* Badge */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 mb-8"
+            initial={{ opacity: 0, scale: 0.8, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.8, ease: "backOut" }}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-10 group cursor-default"
           >
-            <Sparkles className="w-4 h-4 text-blue-600" />
-            <span className="text-sm font-medium text-blue-700">
-              Trusted by 200+ companies worldwide
+            <div className="p-1 rounded-full bg-blue-500/20 text-blue-400 group-hover:rotate-12 transition-transform duration-500">
+              <Sparkles className="w-4 h-4" />
+            </div>
+            <span className="text-sm font-medium text-slate-300 tracking-wider uppercase">
+              {t('badge')}
             </span>
           </motion.div>
 
-          {/* Main Headline */}
+          {/* Main Title - Multi-line with Gradient */}
           <motion.h1
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-5xl sm:text-6xl lg:text-7xl font-bold text-slate-900 leading-[1.1] tracking-tight font-['Instrument_Sans']"
+            transition={{ duration: 0.8, delay: 0.1 }}
+            className="text-4xl sm:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.95]"
           >
-            We build software that{' '}
-            <span className="relative">
-              <span className="relative z-10 bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 bg-clip-text text-transparent">
-                drives growth
-              </span>
-              <motion.span
-                initial={{ scaleX: 0 }}
-                animate={{ scaleX: 1 }}
-                transition={{ duration: 0.8, delay: 0.5 }}
-                className="absolute bottom-2 left-0 right-0 h-3 bg-blue-200/50 -z-10 origin-left"
-              />
+            {t('title')}{' '}
+            <span className="bg-gradient-to-br from-blue-400 via-purple-500 to-fuchsia-500 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(168,85,247,0.4)]">
+              {t('titleAccent')}
             </span>
           </motion.h1>
 
-          {/* Subheadline */}
+          {/* Subtitle */}
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="mt-8 text-xl sm:text-2xl text-slate-600 leading-relaxed max-w-2xl mx-auto"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 1, delay: 0.3 }}
+            className="mt-10 text-xl sm:text-2xl text-slate-400 leading-relaxed font-light"
           >
-            From concept to launch, we craft exceptional digital experiences
-            that transform businesses and delight users.
+            {t('description')}
           </motion.p>
 
-          {/* CTA Buttons */}
+          {/* Action Buttons */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4"
+            transition={{ duration: 0.6, delay: 0.5 }}
+            className="mt-14 flex flex-col sm:flex-row gap-6 items-center"
           >
             <Button
-              onClick={scrollToContact}
               size="lg"
-              className="bg-slate-900 hover:bg-slate-800 text-white px-8 h-14 rounded-2xl text-lg font-medium shadow-xl shadow-slate-900/10 hover:shadow-slate-900/20 transition-all duration-300 group"
+              className="h-16 px-10 rounded-full bg-white text-slate-900 hover:bg-slate-100 text-lg font-bold transition-all duration-300 hover:scale-[1.03] active:scale-95 group shadow-[0_0_30px_rgba(255,255,255,0.2)]"
+              onClick={() => scrollToSection('#what-we-do')}
             >
-              Start Your Project
-              <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+              {t('cta')}
+              <ArrowRight className="w-6 h-6 ms-2 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
             </Button>
-            <Button
-              onClick={scrollToPortfolio}
-              variant="outline"
-              size="lg"
-              className="px-8 h-14 rounded-2xl text-lg font-medium border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all duration-300"
+
+            <button
+              className="group flex items-center gap-3 text-slate-300 hover:text-white transition-colors"
+              onClick={() => scrollToSection('#partners')}
             >
-              View Our Work
-            </Button>
+              <div className="w-12 h-12 rounded-full glass flex items-center justify-center group-hover:border-white/20 transition-all">
+                <Globe className="w-5 h-5" />
+              </div>
+              <span className="font-semibold text-lg">{t('trustedGlobally')}</span>
+            </button>
           </motion.div>
 
-          {/* Stats */}
+          {/* Stats Grid */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-            className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 1, delay: 0.8 }}
+            className="mt-24 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-2 gap-12 lg:gap-16"
           >
-            {[
-              { value: '200+', label: 'Projects Delivered' },
-              { value: '50+', label: 'Happy Clients' },
-              { value: '15+', label: 'Team Members' },
-              { value: '8+', label: 'Years Experience' },
-            ].map((stat, index) => (
-              <motion.div
-                key={stat.label}
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.4, delay: 0.5 + index * 0.1 }}
-                className="text-center"
-              >
-                <div className="text-3xl sm:text-4xl font-bold text-slate-900 font-['Instrument_Sans']">
-                  {stat.value}
-                </div>
-                <div className="mt-1 text-sm text-slate-500">{stat.label}</div>
-              </motion.div>
+            {[0, 1, 2, 3].map((i) => (
+              <div key={i} className="flex flex-col items-center lg:items-start text-center lg:text-start">
+                <span className="text-4xl font-bold bg-white bg-clip-text text-transparent opacity-90">
+                  {t(`stats.${i}.value`)}
+                </span>
+                <span className="text-sm text-slate-500 uppercase tracking-widest mt-2">
+                  {t(`stats.${i}.label`)}
+                </span>
+              </div>
             ))}
           </motion.div>
         </div>
 
-        {/* Floating Elements */}
-        <motion.div
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-          className="hidden lg:block absolute left-8 top-1/2 -translate-y-1/2"
-        >
-          <div className="flex flex-col gap-4">
-            <div className="w-14 h-14 rounded-2xl bg-white shadow-lg shadow-slate-200/50 border border-slate-100 flex items-center justify-center">
-              <Code2 className="w-6 h-6 text-blue-600" />
-            </div>
-            <div className="w-14 h-14 rounded-2xl bg-white shadow-lg shadow-slate-200/50 border border-slate-100 flex items-center justify-center">
-              <Zap className="w-6 h-6 text-amber-500" />
-            </div>
-          </div>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, x: 50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.7 }}
-          className="hidden lg:block absolute right-8 top-1/2 -translate-y-1/2"
-        >
-          <div className="bg-white rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-100 p-4 max-w-xs">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center">
-                <div className="w-3 h-3 rounded-full bg-green-500" />
-              </div>
-              <div>
-                <div className="text-sm font-medium text-slate-900">
-                  Project Launched
-                </div>
-                <div className="text-xs text-slate-500">
-                  FinTech Dashboard • 2 days ago
-                </div>
-              </div>
-            </div>
-          </div>
-        </motion.div>
+        {/* 3D Scene Section - Conditional render for performance */}
+        <div className="relative h-[500px] lg:h-[700px] w-full hidden lg:block">
+          <ThreeScene />
+        </div>
       </div>
 
-      {/* Scroll Indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1, duration: 0.6 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
-      >
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
-          className="w-6 h-10 rounded-full border-2 border-slate-300 flex items-start justify-center p-2"
-        >
-          <div className="w-1.5 h-1.5 rounded-full bg-slate-400" />
-        </motion.div>
-      </motion.div>
+      {/* Scroll Background Decoration */}
+      <div className="absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-[#020617] to-transparent z-20" />
     </section>
   )
 }

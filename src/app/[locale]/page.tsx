@@ -3,11 +3,8 @@ import {
     Navbar,
     Hero,
     Services,
-    Portfolio,
-    Team,
-    Testimonials,
-    Blog,
-    Contact,
+    Results,
+    Partners,
     Footer,
 } from '@/components/landing'
 
@@ -16,15 +13,12 @@ export default async function Index({ params }: { params: Promise<{ locale: stri
     setRequestLocale(locale);
 
     return (
-        <main className="min-h-screen bg-white dark:bg-background">
+        <main className="min-h-screen bg-[#020617] overflow-x-hidden">
             <Navbar />
             <Hero />
             <Services />
-            <Portfolio />
-            <Team />
-            <Testimonials />
-            <Blog />
-            <Contact />
+            <Results />
+            <Partners />
             <Footer />
         </main>
     )
