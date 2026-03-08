@@ -101,5 +101,10 @@
       "title": "Limitation of Liability",
       "text": "In no event shall AlphaVerse or its partners be liable for any damages arising out of the use or inability to use the materials on our website."
     }
+  },
+  "NotFound": {
+    "title": "404 - Page Not Found",
+    "description": "The page you are looking for doesn't exist or has been moved.",
+    "backHome": "Back to Home"
   }
 }

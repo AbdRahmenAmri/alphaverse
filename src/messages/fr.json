@@ -101,5 +101,10 @@
       "title": "Limitation de responsabilité",
       "text": "En aucun cas AlphaVerse ou ses partenaires ne pourront être tenus responsables de tout dommage résultant de l'utilisation ou de l'impossibilité d'utiliser les documents figurant sur notre site Web."
     }
+  },
+  "NotFound": {
+    "title": "404 - Page Non Trouvée",
+    "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
   }
 }
