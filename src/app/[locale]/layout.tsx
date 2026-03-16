@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         openGraph: {
             title: titles[locale] || titles.en,
             description: descriptions[locale] || descriptions.en,
-            url: `https://alphaverse.com/${locale}`,
+            url: `https://alphaverse.tn/${locale}`,
             siteName: 'AlphaVerse',
             images: [
                 {

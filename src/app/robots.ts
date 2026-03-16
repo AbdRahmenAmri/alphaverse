@@ -5,8 +5,8 @@ export default function robots(): MetadataRoute.Robots {
         rules: {
             userAgent: '*',
             allow: '/',
-            disallow: '/private/',
+            disallow: ['/_next/', '/api/', '/admin/'],
         },
-        sitemap: 'https://alphaverse.dev/sitemap.xml',
+        sitemap: 'https://alphaverse.tn/sitemap.xml',
     }
 }

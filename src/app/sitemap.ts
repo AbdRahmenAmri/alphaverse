@@ -1,18 +1,22 @@
 import { MetadataRoute } from 'next'
 
+const locales = ['en', 'fr', 'ar'];
+const pages = ['', '/privacy', '/terms'];
+const baseUrl = 'https://alphaverse.tn';
+
 export default function sitemap(): MetadataRoute.Sitemap {
-    return [
-        {
-            url: 'https://alphaverse.dev',
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 1,
-        },
-        {
-            url: 'https://alphaverse.dev/sign-in',
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.8,
-        },
-    ]
+    const sitemapEntries: MetadataRoute.Sitemap = [];
+
+    locales.forEach((locale) => {
+        pages.forEach((page) => {
+            sitemapEntries.push({
+                url: `${baseUrl}/${locale}${page}`,
+                lastModified: new Date(),
+                changeFrequency: page === '' ? 'daily' : 'monthly',
+                priority: page === '' ? 1 : 0.8,
+            });
+        });
+    });
+
+    return sitemapEntries;
 }
