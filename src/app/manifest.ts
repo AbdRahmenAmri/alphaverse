@@ -4,11 +4,11 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'AlphaVerse',
     short_name: 'AlphaVerse',
-    description: 'AlphaVerse scales startups and businesses into the future through high-end engineering, stunning UI/UX, and smart innovation.',
+    description: 'Custom apps, business tools and ongoing hosting and maintenance from AlphaVerse.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#000000',
-    theme_color: '#000000',
+    background_color: '#fcfcfe',
+    theme_color: '#fcfcfe',
     icons: [
       {
         src: '/icon.png',

@@ -1,7 +1,2 @@
 export { Navbar } from './Navbar'
-export { Hero } from './Hero'
-export { Services } from './Services'
-export { Results } from './Results'
-export { Partners } from './Partners'
 export { Footer } from './Footer'
-export { ThreeScene } from './ThreeScene'

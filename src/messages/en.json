@@ -1,66 +1,7 @@
 {
-  "Common": {
-    "title": "AlphaVerse",
-    "nav": {
-      "whatWeDo": "What We Do",
-      "results": "Results",
-      "partners": "Partners",
-      "contact": "Contact"
-    }
-  },
-  "Hero": {
-    "badge": "Next Gen Software Development Agency",
-    "title": "Leading the Next Generation of",
-    "titleAccent": "Software Innovation",
-    "description": "AlphaVerse scales startups and businesses into the future through high-end engineering, stunning UI/UX, and smart innovation.",
-    "cta": "Explore Our Vision",
-    "stats": [
-      { "value": "99%", "label": "Success Rate" },
-      { "value": "5x", "label": "Faster Scaling" },
-      { "value": "20+", "label": "Enterprise Partners" },
-      { "value": "$100M+", "label": "Client Value" }
-    ],
-    "trustedGlobally": "Trusted Globally"
-  },
-  "WhatWeDo": {
-    "title": "What We Do",
-    "subtitle": "Future-Proof Solutions",
-    "description": "We don't just build apps; we architect ecosystems that define the next generation of business.",
-    "services": [
-      {
-        "title": "Product Engineering",
-        "description": "Crafting resilient, high-performance software systems that scale with your ambitions."
-      },
-      {
-        "title": "Immersive UI/UX",
-        "description": "Designing stunning, intuitive interfaces that deliver premium user experiences."
-      },
-      {
-        "title": "AI & Automation",
-        "description": "Integrating cutting-edge intelligence to streamline operations and drive innovation."
-      }
-    ]
-  },
-  "Results": {
-    "title": "Results We Deliver",
-    "subtitle": "Our Promise",
-    "items": [
-      { "title": "Market Dominance", "description": "We equip you with the tools to lead your industry, not just follow." },
-      { "title": "Operational Excellence", "description": "Streamlined workflows and automated systems that boost efficiency by 300%." },
-      { "title": "Stunning Brand Identity", "description": "Digital products that evoke trust and position you as a market leader." }
-    ],
-    "growthOptimized": "Growth Optimized"
-  },
-  "Partners": {
-    "title": "Global Partners & Collaborators"
-  },
   "Footer": {
-    "tagline": "The Future is Built Here.",
-    "contact": "Contact Us",
-    "linkedin": "LinkedIn",
     "phone": "Phone",
     "email": "Email",
-    "rights": "© 2026 AlphaVerse. Leading the Next Generation.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service"
   },
@@ -103,8 +44,53 @@
     }
   },
   "NotFound": {
-    "title": "404 - Page Not Found",
+    "title": "Page not found",
     "description": "The page you are looking for doesn't exist or has been moved.",
     "backHome": "Back to Home"
+  },
+  "Studio": {
+    "kicker": "Software for your business",
+    "title": "Built around",
+    "accent": "the way you work.",
+    "intro": "We build apps for your customers and fit everyday business tools to your team. We host and look after both, even after launch.",
+    "cta": "Talk about your project",
+    "explore": "Explore our services",
+    "services": "Services",
+    "questions": "Questions",
+    "contact": "Let’s talk",
+    "serviceLabel": "Where we can help",
+    "serviceHeading": "What does your business need?",
+    "offers": [
+      [
+        "Customer bookings and orders",
+        "Still taking bookings by phone or orders by message? We build a site or app where customers can choose a slot, place an order and check its status themselves."
+      ],
+      [
+        "Sales and stock in one place",
+        "When a quote becomes an order, your team should only enter it once. We connect quotes, orders and inventory so sales and fulfilment see the same quantities and delivery dates."
+      ],
+      [
+        "Hosting and ongoing support",
+        "Already have an app your team relies on? We host it, apply updates and investigate faults, so the person taking orders has someone to call when a screen stops working."
+      ]
+    ],
+    "faqHeading": "Before we get started",
+    "faq": [
+      [
+        "Do we need to know what to build?",
+        "Start with a task that takes too long, a customer request or an idea. We’ll talk through who it would help and what a first version could do."
+      ],
+      [
+        "Can we start with an existing tool?",
+        "Yes. We can adapt an existing business tool when it fits your needs, or build a custom app when your way of working calls for one."
+      ],
+      [
+        "Who takes care of the software after launch?",
+        "We can host it on our servers, maintain it and work with you on changes as your business grows."
+      ]
+    ],
+    "contactHeading": "Let’s talk about your project.",
+    "contactText": "Tell us how you handle bookings, orders or daily operations today, and what you’d like to change.",
+    "language": "Language"
   }
 }

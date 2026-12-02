@@ -1,66 +1,7 @@
 {
-  "Common": {
-    "title": "AlphaVerse",
-    "nav": {
-      "whatWeDo": "Ce que nous faisons",
-      "results": "Résultats",
-      "partners": "Partenaires",
-      "contact": "Contact"
-    }
-  },
-  "Hero": {
-    "badge": "Agence de développement logiciel de nouvelle génération",
-    "title": "Au cœur de la prochaine génération de",
-    "titleAccent": "L'innovation logicielle",
-    "description": "AlphaVerse propulse les startups et les entreprises vers le futur grâce à une ingénierie de pointe, un design UI/UX époustouflant et une innovation intelligente.",
-    "cta": "Explorez Notre Vision",
-    "stats": [
-      { "value": "99%", "label": "Taux de Réussite" },
-      { "value": "5x", "label": "Scaling Plus Rapide" },
-      { "value": "20+", "label": "Partenaires Entreprise" },
-      { "value": "100M$+", "label": "Valeur Client" }
-    ],
-    "trustedGlobally": "Approuvé par des entreprises mondiales"
-  },
-  "WhatWeDo": {
-    "title": "Ce que nous faisons",
-    "subtitle": "Solutions d'avenir",
-    "description": "Nous ne nous contentons pas de créer des applications ; nous architecturons des écosystèmes qui définissent la prochaine génération d'affaires.",
-    "services": [
-      {
-        "title": "Ingénierie de Produit",
-        "description": "Concevoir des systèmes logiciels résilients et performants qui évoluent avec vos ambitions."
-      },
-      {
-        "title": "UI/UX Immersif",
-        "description": "Concevoir des interfaces époustouflantes et intuitives qui offrent des expériences utilisateur premium."
-      },
-      {
-        "title": "IA & Automatisation",
-        "description": "Intégrer une intelligence de pointe pour rationaliser les opérations et stimuler l'innovation."
-      }
-    ]
-  },
-  "Results": {
-    "title": "Les Résultats que nous Livrons",
-    "subtitle": "Notre Promesse",
-    "items": [
-      { "title": "Dominance du Marché", "description": "Nous vous dotons des outils nécessaires pour diriger votre secteur, et non seulement le suivre." },
-      { "title": "Excellence Opérationnelle", "description": "Flux de travail rationalisés et systèmes automatisés qui augmentent l'efficacité de 300 %." },
-      { "title": "Identité de Marque Époustouflante", "description": "Des produits numériques qui inspirent confiance et vous positionnent comme un leader du marché." }
-    ],
-    "growthOptimized": "Croissance Optimisée"
-  },
-  "Partners": {
-    "title": "Partenaires et Collaborateurs Mondiaux"
-  },
   "Footer": {
-    "tagline": "L'avenir se construit ici.",
-    "contact": "Contactez-nous",
-    "linkedin": "LinkedIn",
     "phone": "Téléphone",
     "email": "Email",
-    "rights": "© 2026 AlphaVerse. À la tête de la prochaine génération.",
     "privacy": "Politique de confidentialité",
     "terms": "Conditions d'utilisation"
   },
@@ -103,8 +44,53 @@
     }
   },
   "NotFound": {
-    "title": "404 - Page Non Trouvée",
+    "title": "Page introuvable",
     "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
     "backHome": "Retour à l'accueil"
+  },
+  "Studio": {
+    "kicker": "Des logiciels pour votre entreprise",
+    "title": "Des outils adaptés",
+    "accent": "à votre quotidien.",
+    "intro": "Nous créons des applications pour vos clients et adaptons vos outils de gestion à votre équipe. Nous assurons aussi leur hébergement et leur entretien.",
+    "cta": "Parlons de votre projet",
+    "explore": "Découvrir nos services",
+    "services": "Services",
+    "questions": "Questions",
+    "contact": "Contact",
+    "serviceLabel": "Nos services",
+    "serviceHeading": "De quoi votre entreprise a-t-elle besoin ?",
+    "offers": [
+      [
+        "Réservations et commandes en ligne",
+        "Vous prenez les rendez-vous par téléphone ou les commandes par message ? Nous créons un site ou une application où vos clients choisissent un créneau, passent commande et suivent son avancement."
+      ],
+      [
+        "Ventes et stocks au même endroit",
+        "Quand un devis devient une commande, votre équipe le saisit une seule fois. Nous relions devis, commandes et stocks pour que les vendeurs et les équipes de livraison voient les mêmes quantités et délais."
+      ],
+      [
+        "Hébergement et suivi technique",
+        "Votre équipe dépend déjà d’une application ? Nous assurons son hébergement, ses mises à jour et le diagnostic des pannes. Si la prise de commande se bloque, vous savez qui appeler."
+      ]
+    ],
+    "faqHeading": "Avant de commencer",
+    "faq": [
+      [
+        "Faut-il déjà avoir un projet précis ?",
+        "Une tâche qui prend trop de temps ou une demande client suffit pour commencer. Ensemble, nous définissons à qui l’outil servira et ce que pourrait faire une première version."
+      ],
+      [
+        "Peut-on partir d’un outil existant ?",
+        "Oui. Nous pouvons adapter un outil à vos besoins ou créer une application sur mesure si votre activité le demande."
+      ],
+      [
+        "Qui s’en occupe après le lancement ?",
+        "Nous pouvons héberger votre logiciel sur nos serveurs, en assurer la maintenance et le faire évoluer avec votre entreprise."
+      ]
+    ],
+    "contactHeading": "Parlons de votre projet.",
+    "contactText": "Expliquez-nous comment vous gérez vos réservations, vos commandes ou votre activité au quotidien et ce que vous aimeriez changer.",
+    "language": "Langue"
   }
 }

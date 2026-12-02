@@ -10,7 +10,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
     return (
         <main className="min-h-screen bg-[#020617] text-white">
             <Navbar />
-            <div className="max-w-4xl mx-auto px-6 pt-40 pb-20">
+            <div className="max-w-4xl mx-auto px-6 pt-20 pb-20">
                 <h1 className="text-5xl font-black mb-12 tracking-tight">{t('title')}</h1>
                 <div className="prose prose-invert max-w-none space-y-12 text-slate-400 text-lg font-light">
                     <section>

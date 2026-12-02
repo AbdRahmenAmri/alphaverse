@@ -7,5 +7,5 @@ export const routing = defineRouting({
 });
 
 // Lightweight wrappers around Next.js navigation APIs
-export const { Link, redirect, usePathname, useRouter, getPathname } =
+export const { Link, usePathname } =
     createNavigation(routing);
